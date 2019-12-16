@@ -1,4 +1,4 @@
-## Package creation
+## Package Creation
 
 ### Cleanup
 
@@ -18,3 +18,7 @@ Finally, you can create the package with this command run from inside this repos
 ```
 snapcraft
 ```
+
+## Package Publication
+
+TODO
