@@ -1,5 +1,12 @@
 ## Package Creation
 
+### Install latest Version of Snapcraft
+
+You can install the latest version using snap (do not use the old version provided with APT):
+```
+snap install snapcraft --classic
+```
+
 ### Cleanup
 
 First you have to make sure to cleanup old artifacts from a previous build, the old VM can be cleaned with these commands:
