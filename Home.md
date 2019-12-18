@@ -26,6 +26,21 @@ Finally, you can create the package with this command run from inside this repos
 snapcraft
 ```
 
+## Package Testing
+
+Once created, the snap package may be installed and tested locally:
+
+```
+snap install webots_R2019b-rev1_amd64.snap --dangerous
+```
+
 ## Package Publication
 
-TODO
+Finally, it should be uploaded to the [snap store](https://snapcraft.io):
+
+```
+snapcraft login cyberbotics
+snapcraft push webots_R2019b-rev1_amd64.snap
+```
+
+Once uploaded on [snapcraft.io](https://snapcraft.io), it should be published in the release-candidate channel for QA testing. QA testing should happen on the latest LTS Ubuntu release, as well as on other Linux distributions: Fedora, ArchLinux, Mint, OpenSuse, etc. 
