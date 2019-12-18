@@ -34,6 +34,11 @@ Once created, the snap package may be installed and tested locally:
 snap install webots_R2019b-rev1_amd64.snap --dangerous
 ```
 
+On Ubuntu 16.04 you might need to enable the experimental layout:
+```
+snap set core experimental.layouts=true
+```
+
 ## Package Publication
 
 Finally, it should be uploaded to the [snap store](https://snapcraft.io):
