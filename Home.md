@@ -11,7 +11,7 @@ snap install snapcraft --classic
 
 First you have to make sure to cleanup old artifacts from a previous build, the old VM can be cleaned with these commands:
 ```
-multipass purge snapcraft-webots
+multipass delete snapcraft-webots
 multipass purge
 ```
 
