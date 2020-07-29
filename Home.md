@@ -45,7 +45,7 @@ Finally, it should be uploaded to the [snap store](https://snapcraft.io):
 
 ```
 snapcraft login cyberbotics
-snapcraft push webots_R2019b-rev1_amd64.snap
+snapcraft upload webots_R2019b-rev1_amd64.snap
 ```
 
 Once uploaded on [snapcraft.io](https://snapcraft.io), it should be published in the release-candidate channel for QA testing. QA testing should happen on the latest LTS Ubuntu release, as well as on other Linux distributions: Fedora, ArchLinux, Mint, OpenSuse, etc. 
