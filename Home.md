@@ -48,4 +48,6 @@ snapcraft login cyberbotics
 snapcraft upload webots_R2019b-rev1_amd64.snap
 ```
 
-Once uploaded on [snapcraft.io](https://snapcraft.io), it should be published in the release-candidate channel for QA testing. QA testing should happen on the latest LTS Ubuntu release, as well as on other Linux distributions: Fedora, ArchLinux, Mint, OpenSuse, etc. 
+Once uploaded on [snapcraft.io](https://snapcraft.io), it should be published in the release-candidate channel for QA testing. QA testing should happen on the latest LTS Ubuntu release, as well as on other Linux distributions: Fedora, ArchLinux, Mint, OpenSuse, etc.
+
+The [upload.sh](https://github.com/cyberbotics/webots-snap/blob/master/upload.sh) script may be helpful in case the upload is failing randomly as it used to be the case when the webots snap was very large.
