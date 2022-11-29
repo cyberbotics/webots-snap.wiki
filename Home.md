@@ -44,7 +44,9 @@ snap set core experimental.layouts=true
 Finally, it should be uploaded to the [snap store](https://snapcraft.io):
 
 ```
-snapcraft login cyberbotics
+snapcraft login
+Email: webmaster@cyberbotics.com
+Password:
 snapcraft upload webots_R2019b-rev1_amd64.snap
 ```
 
